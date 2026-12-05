@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f3d5e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAD00lEQVR4nO3cwXHjRhRF0ZYTUBiOQkk4AO0mqsnB+TgbL6TSaCSKBPEaA/3+50SAxa3XDVSRD49PzwP2+uvsB6A2AREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBERFQ6r8f/579CGcSUKR5PUNAhAS0n/kZAsr9/fOfsx/hTALayfy8ENAe6nkjICICupv5eU9ARAR0H/PzgYDu8Lme5u/wQ0CEBLSVw+siAW2inq8IiIiAbjM/VwiIiIBuuDI/3uGHgK5zeN0kICIC+pL52UJARAR0mfnZSEAXqGc7Ae3kHf6FgD4yP3cREBEB/cb83EtAv6hnBwEREdAr87OPgMZQT0BAe/gI9EZA5iciICLdAzI/odYBqSfXOiByfQMyP1P0DWg37/DvNQ3I/MzSMSD1TNQxICZqF5D5matdQMzVKyDzM12jgKbU4x3+g0YBcYQuATm8DtIlIA7SIiDzc5z1A1LPodYPiEMtHtDc+fEO/9nKATm8/oCVA+IPeHh8ej77GQ5Ren4KnZUW6NspVM9YNaDS81PLggGVrqfW/IwlA6qrXD1jvYBKz09FqwVUV8X5GYsFVHd+itYzVgqobj2lrRNQXXXnZywTUN35KV3PWCYgzrJCQObnROUDUs+5ygfEuWoHZH5OVzgg9XwHhQPiO6gakPn5JqoGVNRi9YyiAdWdn/XUC6huPevNz6gYUFFL1jPKBVR3flZVLKCiVp2fUSsg8/MNLfvL1H2OaHTh+Rm1FqiitesZAnrPEbmDgA60/PwMAR2nQz1DQIQE9Mqf4e0joPn61DMEREhAk7WanyGgubrVMwT0wifE3QQ0TcP5GQKapWc9Q0CEBDThAtR2foaAcp3rGQIiJKBI8/kZAkqoZwjIJ8RQ94B2Mz8vBLSHet4IiEjrgPZdgMzPe60D2kE9HwiIiIDuYH4+E9BW6rmob0A+IU7RN6C7mJ+vCOg29VwhICJNA9p+ATI/1zUNaCP13CQgIgL6kvnZQkCXqWejjgH5hDhRx4BuMj/bCegj9dxFQETaBXT9AmR+7tUuIOYS0C/mZwcBvVLPPgIi0iugr27Q5me3XgFdpJ6EgIh0D8j8hBoF9PkCpJ5co4A4Qt+AzM8UTQNSzyxNA2KWLgG9v0Gbn4m6BPRGPXO1C4i5egVkfqZrEdDLBUg9R2gREMfpEpD5OcjD49Pz2c9AYV0WiIMIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIyP/rK8s5QQpHjQAAAABJRU5ErkJggg==">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAD00lEQVR4nO3cwXHjRhRF0ZYTUBiOQkk4AO0mqsnB+TgbL6TSaCSKBPEaA/3+50SAxa3XDVSRD49PzwP2+uvsB6A2AREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBERFQ6r8f/579CGcSUKR5PUNAhAS0n/kZAsr9/fOfsx/hTALayfy8ENAe6nkjICICupv5eU9ARAR0H/PzgYDu8Lme5u/wQ0CEBLSVw+siAW2inq8IiIiAbjM/VwiIiIBuuDI/3uGHgK5zeN0kICIC+pL52UJARAR0mfnZSEAXqGc7Ae3kHf6FgD4yP3cREBEB/cb83EtAv6hnBwEREdAr87OPgMZQT0BAe/gI9EZA5iciICLdAzI/odYBqSfXOiByfQMyP1P0DWg37/DvNQ3I/MzSMSD1TNQxICZqF5D5matdQMzVKyDzM12jgKbU4x3+g0YBcYQuATm8DtIlIA7SIiDzc5z1A1LPodYPiEMtHtDc+fEO/9nKATm8/oCVA+IPeHh8ej77GQ5Ren4KnZUW6NspVM9YNaDS81PLggGVrqfW/IwlA6qrXD1jvYBKz09FqwVUV8X5GYsFVHd+itYzVgqobj2lrRNQXXXnZywTUN35KV3PWCYgzrJCQObnROUDUs+5ygfEuWoHZH5OVzgg9XwHhQPiO6gakPn5JqoGVNRi9YyiAdWdn/XUC6huPevNz6gYUFFL1jPKBVR3flZVLKCiVp2fUSsg8/MNLfvL1H2OaHTh+Rm1FqiitesZAnrPEbmDgA60/PwMAR2nQz1DQIQE9Mqf4e0joPn61DMEREhAk7WanyGgubrVMwT0wifE3QQ0TcP5GQKapWc9Q0CEBDThAtR2foaAcp3rGQIiJKBI8/kZAkqoZwjIJ8RQ94B2Mz8vBLSHet4IiEjrgPZdgMzPe60D2kE9HwiIiIDuYH4+E9BW6rmob0A+IU7RN6C7mJ+vCOg29VwhICJNA9p+ATI/1zUNaCP13CQgIgL6kvnZQkCXqWejjgH5hDhRx4BuMj/bCegj9dxFQETaBXT9AmR+7tUuIOYS0C/mZwcBvVLPPgIi0iugr27Q5me3XgFdpJ6EgIh0D8j8hBoF9PkCpJ5co4A4Qt+AzM8UTQNSzyxNA2KWLgG9v0Gbn4m6BPRGPXO1C4i5egVkfqZrEdDLBUg9R2gREMfpEpD5OcjD49Pz2c9AYV0WiIMIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIyP/rK8s5QQpHjQAAAABJRU5ErkJggg==">
+<title>حاسبة المهندس الكهربائي</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;background:#eef2f6;color:#13222f}
+header{background:#0f3d5e;color:#fff;padding:14px 16px;font-size:19px;font-weight:700}
+nav{display:flex;overflow-x:auto;background:#fff;border-bottom:1px solid #d5dde5;position:sticky;top:0}
+nav button{flex:1;min-width:86px;padding:12px 6px;border:0;background:none;font:inherit;font-size:14px;color:#456;border-bottom:3px solid transparent}
+nav button.on{color:#0f3d5e;border-color:#e8a20c;font-weight:700}
+main{padding:14px;max-width:560px;margin:auto}
+section{display:none}section.on{display:block}
+label{display:block;margin:12px 0 4px;font-size:14px;color:#345}
+input,select{width:100%;padding:11px;font:inherit;font-size:16px;border:1px solid #b9c5d0;border-radius:8px;background:#fff}
+.row{display:flex;gap:8px}.row>*{flex:1}
+.go{margin-top:16px;width:100%;padding:13px;border:0;border-radius:10px;background:#0f3d5e;color:#fff;font:inherit;font-size:17px;font-weight:700}
+.res{margin-top:16px;background:#fff;border-radius:10px;padding:14px;border-right:5px solid #e8a20c;line-height:1.9}
+.res b{font-size:18px;color:#0f3d5e}
+.warn{color:#b3261e;font-weight:700}
+.ok{color:#1b7a3a;font-weight:700}
+.note{margin-top:18px;font-size:12px;color:#667;line-height:1.7}
+.ld{display:grid;grid-template-columns:2fr 1.3fr .8fr .9fr auto;gap:5px;margin-top:6px}
+.ld input{padding:8px;font-size:14px}
+.ld button{border:0;background:#e5eaf0;border-radius:6px;padding:0 9px;font-size:18px}
+.add{margin-top:8px;padding:9px;border:1px dashed #789;background:none;border-radius:8px;width:100%;font:inherit}
+.est{margin-top:10px;padding:8px 10px;background:#fff4d6;border-radius:8px;font-size:12px;line-height:1.7;color:#6b4a00}
+.bad input{border-color:#b3261e;background:#fdecea}
+.brknote{margin-top:14px;padding:10px 12px;background:#fdecea;border-right:5px solid #b3261e;border-radius:8px;font-size:13px;line-height:1.8;color:#5c1410}
+.hd{font-size:11px;color:#678;margin-top:10px}
+</style>
+</head>
+<body>
+<header>⚡ حاسبة المهندس الكهربائي</header>
+<nav id="tabs">
+<button data-t="cable" class="on">قطر الكابل</button>
+<button data-t="vd">هبوط الجهد</button>
+<button data-t="board">حمل اللوحة</button>
+<button data-t="brk">القاطع</button>
+</nav>
+<main>
+
+<section id="cable" class="on">
+<label>النظام</label>
+<select id="c_ph"><option value="1">فاز واحد 220 فولت</option><option value="3" selected>3 فاز 380 فولت</option></select>
+<div class="row"><div><label>القدرة (كيلوواط)</label><input id="c_p" type="number" inputmode="decimal" placeholder="مثال 15"></div>
+<div><label>معامل القدرة</label><input id="c_pf" type="number" inputmode="decimal" value="0.85" step="0.01"></div></div>
+<div class="row"><div><label>الطول (متر)</label><input id="c_l" type="number" inputmode="decimal" value="50"></div>
+<div><label>أقصى هبوط جهد %</label><input id="c_vd" type="number" inputmode="decimal" value="3" step="0.5"></div></div>
+<div class="row"><div><label>الموصل</label><select id="c_m"><option value="cu">نحاس</option><option value="al">ألومنيوم</option></select></div>
+<div><label>درجة حرارة الجو</label><select id="c_t"><option value="1">30°</option><option value="0.94">35°</option><option value="0.87" selected>40°</option><option value="0.79">45°</option><option value="0.71">50°</option></select></div></div>
+<label>عدد الدوائر المجمعة في نفس المسار</label>
+<select id="c_g"><option value="1">1</option><option value="0.8">2</option><option value="0.7">3</option><option value="0.65">4</option><option value="0.6">5 أو أكتر</option></select>
+<button class="go" onclick="doCable()">احسب</button>
+<div id="c_out"></div>
+</section>
+
+<section id="vd">
+<label>النظام</label>
+<select id="v_ph"><option value="1">فاز واحد 220 فولت</option><option value="3" selected>3 فاز 380 فولت</option></select>
+<div class="row"><div><label>التيار (أمبير)</label><input id="v_i" type="number" inputmode="decimal" placeholder="مثال 40"></div>
+<div><label>معامل القدرة</label><input id="v_pf" type="number" inputmode="decimal" value="0.85" step="0.01"></div></div>
+<div class="row"><div><label>مقطع الكابل (مم²)</label><select id="v_s"></select></div>
+<div><label>الطول (متر)</label><input id="v_l" type="number" inputmode="decimal" value="50"></div></div>
+<label>الموصل</label><select id="v_m"><option value="cu">نحاس</option><option value="al">ألومنيوم</option></select>
+<button class="go" onclick="doVd()">احسب</button>
+<div id="v_out"></div>
+</section>
+
+<section id="board">
+<label>النظام</label>
+<select id="b_ph"><option value="1">فاز واحد 220 فولت</option><option value="3" selected>3 فاز 380 فولت</option></select>
+<div class="row"><div><label>معامل القدرة</label><input id="b_pf" type="number" inputmode="decimal" value="0.85" step="0.01"></div>
+<div><label>معامل الاحتياطي %</label><input id="b_sp" type="number" inputmode="decimal" value="20"></div></div>
+<div class="ld hd"><span>الحمل</span><span>واط</span><span>عدد</span><span>معامل طلب</span><span></span></div>
+<div id="b_rows"></div>
+<button class="add" onclick="addLoad()">+ إضافة حمل</button>
+<button class="go" onclick="doBoard()">احسب</button>
+<div id="b_out"></div>
+</section>
+
+<section id="brk">
+<label>النظام</label>
+<select id="k_ph"><option value="1">فاز واحد 220 فولت</option><option value="3" selected>3 فاز 380 فولت</option></select>
+<div class="row"><div><label>القدرة (كيلوواط)</label><input id="k_p" type="number" inputmode="decimal" placeholder="مثال 7.5"></div>
+<div><label>معامل القدرة</label><input id="k_pf" type="number" inputmode="decimal" value="0.85" step="0.01"></div></div>
+<label>نوع الحمل</label>
+<select id="k_ty"><option value="1">عادي (إضاءة، سخانات، برايز)</option><option value="1.25">موتور (تشغيل مباشر)</option></select>
+<button class="go" onclick="doBrk()">احسب</button>
+<div class="brknote"><b>تنبيه مهم:</b> الحاسبة دي بتحدد قيمة تيار التشغيل للقاطع فقط. <b>مش بتحدد قدرة القطع (kA)</b> ولازم تكون أكبر من تيار القصر المتوقع عند نقطة التركيب، <b>ومش بتتأكد من التنسيق مع الكابل</b> (تحمل الكابل وزمن الفصل وحماية القصر) ولا من نوع المنحنى أو الانتقائية. اعتمد القاطع النهائي من حساب تيار القصر ومن المهندس المسؤول.</div>
+<div id="k_out"></div>
+</section>
+
+<p class="note">الحسابات تقريبية (طريقة تركيب B2، كابل PVC، قيم مبنية على IEC 60364) للدراسة الأولية فقط. راجع الكود المصري وبيانات الشركة المصنعة والمهندس المسؤول قبل التنفيذ.</p>
+</main>
+<script>
+// ---------- core (also tested in node) ----------
+const SIZES=[1.5,2.5,4,6,10,16,25,35,50,70,95,120,150,185,240];
+const AMP2=[17.5,24,32,41,57,76,101,125,151,192,232,269,300,341,400];
+const AMP3=[15.5,21,28,36,50,68,89,110,134,171,207,239,262,296,346];
+const BRK=[6,10,16,20,25,32,40,50,63,80,100,125,160,200,250,320,400,500,630,800];
+const RHO={cu:0.0225,al:0.036}; // ohm.mm2/m at ~70C
+const X=0.00008; // ohm/m
+function current(pkw,V,pf,ph){return ph==3? pkw*1000/(Math.sqrt(3)*380*pf): pkw*1000/(220*pf)}
+function ampacity(i,ph,mat,k){let a=(ph==3?AMP3:AMP2)[i]*k; if(mat=='al')a*=0.78; return a}
+function vdrop(I,S,L,pf,ph,mat){const sin=Math.sqrt(1-pf*pf);const r=RHO[mat]/S;const per=r*pf+X*sin;const f=ph==3?Math.sqrt(3):2;const dv=f*I*L*per;const V=ph==3?380:220;return {dv,pct:dv/V*100}}
+function pickCable(I,ph,mat,k,L,pf,maxPct){
+  let ampIdx=-1,vdIdx=-1;
+  for(let i=0;i<SIZES.length;i++){ if(mat=='al'&&SIZES[i]<16)continue;
+    if(ampIdx<0&&ampacity(i,ph,mat,k)>=(pickBreaker(I)||I))ampIdx=i;
+    if(vdIdx<0&&vdrop(I,SIZES[i],L,pf,ph,mat).pct<=maxPct)vdIdx=i;}
+  if(ampIdx<0||vdIdx<0)return null;
+  const idx=Math.max(ampIdx,vdIdx);
+  return {idx,S:SIZES[idx],byAmp:SIZES[ampIdx],byVd:SIZES[vdIdx],iz:ampacity(idx,ph,mat,k),vd:vdrop(I,SIZES[idx],L,pf,ph,mat)};
+}
+function pickBreaker(I){return BRK.find(b=>b>=I)||null}
+if(typeof module!=='undefined')module.exports={current,ampacity,vdrop,pickCable,pickBreaker,SIZES};
+// ---------- UI ----------
+if(typeof document!=='undefined'){
+const $=id=>document.getElementById(id);
+const f1=x=>x.toFixed(1), f2=x=>x.toFixed(2);
+const NOTICE='<div class="est">⚠ تقدير مبدئي فقط للدراسة. لا يغني عن تصميم المهندس المسؤول ومراجعة الكود المصري وبيانات الشركة المصنعة قبل التنفيذ.</div>';
+class VErr extends Error{}
+// strict number read: rejects blank, NaN, Infinity, text, out of range
+function val(id,label,min,max,opts={}){
+ const raw=String($(id).value).trim().replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+ const v=raw===''?NaN:Number(raw);
+ if(!Number.isFinite(v))throw new VErr(`${label}: ادخل رقم صحيح`);
+ if(opts.minEx?v<=min:v<min)throw new VErr(`${label}: لازم يكون ${opts.minEx?'أكبر من':'على الأقل'} ${min}`);
+ if(v>max)throw new VErr(`${label}: القيمة ${v} كبيرة بشكل غير منطقي (الحد الأقصى ${max})`);
+ return v;
+}
+function show(id,html,isErr){$(id).innerHTML=isErr?`<div class="res warn">${html}</div>`:`<div class="res">${html}${NOTICE}</div>`}
+function guard(id,fn){try{show(id,fn(),false)}catch(e){if(e instanceof VErr)show(id,'⛔ '+e.message+'<br>لم يتم عرض أي نتيجة.',true);else{show(id,'⛔ حصل خطأ غير متوقع، راجع المدخلات.',true)}}}
+document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('#tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id==b.dataset.t));});
+SIZES.forEach(s=>$('v_s').insertAdjacentHTML('beforeend',`<option ${s==16?'selected':''}>${s}</option>`));
+const PF=(id)=>val(id,'معامل القدرة',0.1,1);
+window.doCable=function(){guard('c_out',()=>{
+ const ph=+$('c_ph').value,p=val('c_p','القدرة (كيلوواط)',0,5000,{minEx:true}),pf=PF('c_pf'),L=val('c_l','الطول (متر)',0,5000,{minEx:true}),mx=val('c_vd','أقصى هبوط جهد %',0,15,{minEx:true}),mat=$('c_m').value,k=parseFloat($('c_t').value)*parseFloat($('c_g').value);
+ if(!Number.isFinite(k)||k<=0)throw new VErr('معاملات التصحيح غير صحيحة');
+ const I=current(p,0,pf,ph);
+ if(!Number.isFinite(I)||I<=0)throw new VErr('تعذر حساب التيار من المدخلات');
+ const r=pickCable(I,ph,mat,k,L,pf,mx);
+ if(!r)throw new VErr(`التيار ${f1(I)} أمبير أو شروط هبوط الجهد خارج حدود الجدول. استخدم كابلات على التوازي أو قلل الطول، ولا تعتمد على هذه الحاسبة.`);
+ const b=pickBreaker(I);
+ return `تيار الحمل: <b>${f1(I)} أمبير</b><br>
+ الكابل المناسب: <b>${r.S} مم² ${mat=='cu'?'نحاس':'ألومنيوم'}</b><br>
+ المقطع من التحمل (أكبر من القاطع): ${r.byAmp} مم² | من هبوط الجهد: ${r.byVd} مم²<br>
+ تحمل الكابل بعد المعاملات: ${f1(r.iz)} أمبير<br>
+ هبوط الجهد: ${f2(r.vd.dv)} فولت (${f2(r.vd.pct)}%)<br>
+ القاطع المقترح: <b>${b||'أكبر من 800'} أمبير</b> (تحمل الكابل ${f1(r.iz)} أمبير، أكبر منه)`;
+})};
+window.doVd=function(){guard('v_out',()=>{
+ const ph=+$('v_ph').value,I=val('v_i','التيار (أمبير)',0,10000,{minEx:true}),pf=PF('v_pf'),S=val('v_s','مقطع الكابل',0,240,{minEx:true}),L=val('v_l','الطول (متر)',0,5000,{minEx:true}),mat=$('v_m').value;
+ const r=vdrop(I,S,L,pf,ph,mat),V=ph==3?380:220;
+ if(!Number.isFinite(r.dv)||!Number.isFinite(r.pct))throw new VErr('تعذر الحساب من المدخلات');
+ const ok=r.pct<=3;
+ return `هبوط الجهد: <b>${f2(r.dv)} فولت</b> (<b>${f2(r.pct)}%</b>)<br>
+ الجهد عند الحمل: ${f1(V-r.dv)} فولت<br>
+ <span class="${ok?'ok':r.pct<=5?'':'warn'}">${ok?'ضمن 3% (إضاءة وعام)':r.pct<=5?'أكبر من 3% وضمن 5% (مقبول للقوى)':'أكبر من 5%، زوّد المقطع أو قلل الطول'}</span>`;
+})};
+let rows=0;
+window.addLoad=function(name='',w='',q=1,d=1){rows++;const id='r'+rows;
+ $('b_rows').insertAdjacentHTML('beforeend',`<div class="ld" id="${id}"><input placeholder="الاسم" value="${name}"><input type="number" inputmode="decimal" placeholder="واط" value="${w}"><input type="number" inputmode="numeric" value="${q}"><input type="number" inputmode="decimal" step="0.1" value="${d}"><button onclick="document.getElementById('${id}').remove()">×</button></div>`)};
+addLoad('إضاءة',2000,1,0.9);addLoad('برايز',5000,1,0.5);addLoad('تكييف',3500,3,0.8);
+window.doBoard=function(){guard('b_out',()=>{
+ const ph=+$('b_ph').value,pf=PF('b_pf'),sp=val('b_sp','معامل الاحتياطي %',0,100);
+ let tot=0,dem=0,cnt=0;const bad=[];
+ const list=[...document.querySelectorAll('#b_rows .ld')];
+ list.forEach((r,idx)=>{r.classList.remove('bad');
+  const i=r.querySelectorAll('input');
+  const num=x=>{const t=String(x.value).trim();return t===''?NaN:Number(t)};
+  const w=num(i[1]),q=num(i[2]),d=num(i[3]);
+  const okRow=Number.isFinite(w)&&w>0&&w<=1e7&&Number.isFinite(q)&&Number.isInteger(q)&&q>=1&&q<=1000&&Number.isFinite(d)&&d>0&&d<=1;
+  if(!okRow){r.classList.add('bad');bad.push(idx+1);return}
+  tot+=w*q;dem+=w*q*d;cnt++});
+ if(!list.length)throw new VErr('ضيف حمل واحد على الأقل');
+ if(bad.length)throw new VErr(`الصفوف رقم ${bad.join('، ')} فيها بيانات ناقصة أو غير صحيحة (الواط أكبر من صفر، العدد رقم صحيح من 1، معامل الطلب بين 0 و 1). صلّحها أو احذفها بعلامة ×.`);
+ const design=dem*(1+sp/100)/1000,I=current(design,0,pf,ph),kva=design/pf;
+ if(!Number.isFinite(I)||I<=0)throw new VErr('تعذر الحساب من المدخلات');
+ const b=pickBreaker(I);
+ return `إجمالي الحمل المركب: <b>${f2(tot/1000)} ك.و</b><br>
+ الحمل بعد معامل الطلب: ${f2(dem/1000)} ك.و<br>
+ مع الاحتياطي ${sp}%: <b>${f2(design)} ك.و</b> (${f2(kva)} ك.ف.أ)<br>
+ تيار اللوحة: <b>${f1(I)} أمبير</b><br>
+ القاطع الرئيسي المقترح: <b>${b||'أكبر من 800'} أمبير</b>${ph==3?'<br>وزّع الأحمال على الفازات الثلاثة بالتساوي قدر الإمكان.':''}`;
+})};
+window.doBrk=function(){guard('k_out',()=>{
+ const ph=+$('k_ph').value,p=val('k_p','القدرة (كيلوواط)',0,5000,{minEx:true}),pf=PF('k_pf'),m=parseFloat($('k_ty').value);
+ if(!Number.isFinite(m)||m<1)throw new VErr('نوع الحمل غير صحيح');
+ const I=current(p,0,pf,ph),b=pickBreaker(I*m);
+ if(!Number.isFinite(I)||I<=0)throw new VErr('تعذر حساب التيار');
+ if(!b)throw new VErr(`التيار ${f1(I*m)} أمبير أكبر من 800 أمبير، خارج نطاق الحاسبة.`);
+ return `تيار الحمل: <b>${f1(I)} أمبير</b><br>
+ قيمة القاطع المقترحة (تيار التشغيل فقط): <b>${b} أمبير</b>${m>1?' (محسوبة بزيادة 25% للموتور، والأفضل نوع C أو D)':''}`;
+})};
+}
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>
